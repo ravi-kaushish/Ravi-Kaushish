@@ -79,12 +79,13 @@ I design and build cloud platforms end to end: the architecture first, then the 
 - Salesforce Certified Platform Developer I
 - IBM Certified Business Analytics Specialist
 
-### GitHub stats
+### On GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ravi-Kaushish&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ravi-Kaushish&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
+  <img src="https://img.shields.io/badge/Contributions%20since%202020-2%2C800%2B-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="2,800+ contributions since 2020">
 </p>
+
+<p align="center">Most of my work lives in private repositories and Azure DevOps, so the public graph shows only part of it.</p>
 
 ---
 
